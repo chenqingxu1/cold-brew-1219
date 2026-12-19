@@ -17,3 +17,4 @@ python3 main.py
 ```
 
 Writes `entry.txt` and `dossier.json` under `$MAKEFUN_OUTPUT_DIR/output` (or `./output`) and prints the entry.
+![make.fun](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f.svg)
